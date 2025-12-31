@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Career Ready JK | New Year 2026</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:Poppins, sans-serif;
+}
+
+body{
+  background: linear-gradient(120deg,#001f3f,#001428,#00111f);
+  background-size:300% 300%;
+  animation:bgMove 14s infinite linear;
+  color:white;
+  overflow-x:hidden;
+  position:relative;
+}
+
+@keyframes bgMove{
+  0%{background-position:0% 50%;}
+  50%{background-position:100% 50%;}
+  100%{background-position:0% 50%;}
+}
+
+/* -------- NAVIGATION BAR -------- */
+nav{
+  position:sticky;
+  top:0;
+  z-index:99;
+  width:100%;
+  background:rgba(255,255,255,0.1);
+  backdrop-filter:blur(15px);
+  border-bottom:1px solid rgba(255,255,255,0.2);
+  padding:10px 0;
+  display:flex;
+  flex-wrap:wrap;
+  justify-content:center;
+  align-items:center;
+  gap:8px;
+}
+
+nav a{
+  padding:10px 18px;
+  border-radius:12px;
+  color:#00eaff;
+  text-decoration:none;
+  font-weight:600;
+  font-size:15px;
+  transition:0.3s;
+}
+
+nav a:hover{
+  background:rgba(255,255,255,0.25);
+  color:white;
+}
+
+/* Sections */
+section{
+  padding:40px 20px;
+  display:none;
+  min-height:70vh;
+  text-align:center;
+}
+
+.active{
+  display:block;
+}
+
+/* Card */
+.card{
+  width:90%;
+  max-width:650px;
+  margin:auto;
+  padding:25px;
+  border-radius:20px;
+  background:rgba(255,255,255,0.12);
+  border:1px solid rgba(255,255,255,0.25);
+  backdrop-filter:blur(15px);
+}
+
+h1{
+  font-size:2rem;
+  margin-bottom:15px;
+  text-shadow:0 0 8px #00eaff;
+}
+
+.wish{
+  font-size:1.3rem;
+  margin-bottom:10px;
+  animation:fadeIn 2s ease;
+}
+
+@keyframes fadeIn{
+  from{opacity:0;transform:translateY(20px);}
+  to{opacity:1;transform:translateY(0);}
+}
+
+/* Footer */
+footer{
+  margin-top:40px;
+  padding:18px;
+  text-align:center;
+  background:rgba(255,255,255,0.1);
+  backdrop-filter:blur(10px);
+  border-top:1px solid rgba(255,255,255,0.2);
+}
+
+/* Background Particles (mobile friendly) */
+.particle{
+  position:absolute;
+  width:5px;
+  height:5px;
+  background:#00eaff;
+  border-radius:50%;
+  opacity:0.7;
+  animation:floatUp 12s linear infinite;
+}
+
+@keyframes floatUp{
+  from{transform:translateY(100vh);opacity:0;}
+  to{transform:translateY(-10vh);opacity:0.8;}
+}
+
+/* Responsive text */
+@media(max-width:480px){
+  h1{font-size:1.6rem;}
+  .wish{font-size:1.1rem;}
+}
+</style>
+</head>
+<body>
+
+<!-- Mobile Friendly Particles -->
+<script>
+for(let i=0;i<20;i++){
+  let p=document.createElement("div");
+  p.classList.add("particle");
+  p.style.left=Math.random()*100+"vw";
+  p.style.animationDelay=Math.random()*8+"s";
+  p.style.animationDuration=10+Math.random()*5+"s";
+  document.body.appendChild(p);
+}
+</script>
+
+<!-- NAVIGATION BAR -->
+<nav>
+  <a onclick="showPage('home')">Home</a>
+  <a onclick="showPage('school')">School</a>
+  <a onclick="showPage('wishes')">Wishes</a>
+  <a onclick="showPage('contact')">Contact</a>
+</nav>
+
+<!-- HOME PAGE -->
+<section id="home" class="active">
+  <div class="card">
+    <h1>🎉 Happy New Year 2026 🎉</h1>
+    <h2>Career Ready JK</h2>
+    <p>Welcome to our New Year 2026 celebration website!  
+       May this year bring success, blessings, and new opportunities for every student.</p>
+  </div>
+</section>
+
+<!-- SCHOOL PAGE -->
+<section id="school">
+  <div class="card">
+    <h1>About Career Ready JK</h1>
+    <p>Career Ready JK is a modern educational institution focused on skill development, 
+       confidence building, and preparing students for a bright future in 2026 and beyond.</p>
+  </div>
+</section>
+
+<!-- WISHES PAGE -->
+<section id="wishes">
+  <div class="card">
+    <h1>New Year Wishes 🎊</h1>
+    <p class="wish">✨ May 2026 be full of learning and success!</p>
+    <p class="wish">✨ May every student shine brighter this year!</p>
+    <p class="wish">✨ Wishing peace, joy, and progress for all!</p>
+    <p class="wish">✨ A new year brings new goals — achieve them!</p>
+  </div>
+</section>
+
+<!-- CONTACT PAGE -->
+<section id="contact">
+  <div class="card">
+    <h1>Contact & Location 📍</h1>
+    <p><b>School Name:</b> Career Ready JK</p>
+    <p><b>Location:</b> Near Imamsahib, Shopian (J&K)</p>
+
+    <a href="https://www.google.com/maps/place/Imamsahib,+Shopian"
+       target="_blank"
+       style="color:#00eaff; text-decoration:underline; font-weight:600;">
+       Open Imamsahib on Google Maps
+    </a>
+
+    <br><br>
+    <p><b>Contact:</b> +91 7006652657</p>
+    <p><b>Email:</b> careerreadyjk92@gmail.com</p>
+  </div>
+</section>
+
+
+
+<script>
+function showPage(page){
+  document.querySelectorAll("section").forEach(s=>s.classList.remove("active"));
+  document.getElementById(page).classList.add("active");
+}
+</script>
+
+</body>
+</html>
